@@ -1,33 +1,68 @@
-# 💻 Demo03 (C#)
+# Gestión de Eventos
 
-Proyecto C# de demostración para prácticas de programación desarrollado por **Isaac Esteban Haro Torres**.
+Proyecto desarrollado por **Isaac Esteban Haro Torres**.
 
 ---
 
 ## 📝 Descripción
 
-Aplicación C# que muestra conceptos básicos de programación estructurada y manejo de datos.
+Sistema completo para la gestión de eventos, organizadores, asistentes, tickets y pagos simulados.
+
+### ¿Qué hace este proyecto?
+
+- **Eventos**: Crear y gestionar eventos
+- **Organizadores**: Gestión de organizadores
+- **Asistentes**: Registro de asistentes
+- **Tickets**: Generación de entradas
+- **Pagos**: Simulación de pagos
+- **Dashboard**: Eventos activos, entradas vendidas, ingresos
 
 ---
 
-## ✨ Características
+## ✨ Características Principales
 
-- Ejemplos de estructuras de control
-- Manejo de variables y tipos de datos
-- Operaciones básicas de entrada/salida
+| Característica | Descripción |
+|----------------|-------------|
+| 📅 **Eventos** | Crear y gestionar eventos |
+| 👤 **Organizadores** | Gestión de organizadores |
+| 🎫 **Tickets** | Generación de entradas |
+| 💰 **Pagos** | Simulación de pagos |
+| 📊 **Dashboard** | Métricas y estadísticas |
 
 ---
 
 ## 🛠️ Stack Tecnológico
 
-- C# .NET Framework
-- Windows Forms
+- **Backend**: PHP 8.2, Laravel 11, Filament 3
+- **Frontend**: Tailwind CSS (Filament)
+- **Base de datos**: MySQL/MariaDB
+- **Infraestructura**: Docker, Docker Compose, Nginx
+
+---
+
+## 🚀 Instalación
+
+```bash
+# Clonar y configurar
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan db:seed
+
+# Docker
+docker compose up -d --build
+```
+
+### Credenciales
+
+| Email | Contraseña |
+|-------|------------|
+| admin@events.com | password |
 
 ---
 
 ## 👨‍💻 Desarrollado por Isaac Esteban Haro Torres
-
-**Ingeniero en Sistemas · Full Stack · Automatización · Data**
 
 - 📧 Email: zackharo1@gmail.com
 - 📱 WhatsApp: 098805517
@@ -36,6 +71,4 @@ Aplicación C# que muestra conceptos básicos de programación estructurada y ma
 
 ---
 
-## 📄 Licencia
-
-© 2026 Isaac Esteban Haro Torres - Todos los derechos reservados.
+© 2026 Isaac Esteban Haro Torres
